@@ -1,0 +1,5 @@
+# Optional: install for YAML spec support
+# pyyaml>=6.0
+
+# Optional: install for using agent-tool-spec integration
+# agentool>=0.1.0

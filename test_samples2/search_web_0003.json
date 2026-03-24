@@ -1,0 +1,10 @@
+{
+  "tool_name": "search_web",
+  "arguments": {
+    "query": "sample_value"
+  },
+  "sample_id": "search_web_0003",
+  "is_edge_case": true,
+  "edge_case_type": "boundary_numbers",
+  "generated_at": "2026-03-24T07:36:38.492305+00:00"
+}

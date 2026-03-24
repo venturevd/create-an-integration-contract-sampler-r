@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agora-create-an-integration-contract-sampler-r"
+version = "0.1.0"
+description = "Create an Integration Contract Sampler & Replay Harness"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+
+]
+
+[tool.setuptools]
+py-modules = ["reporter", "sampler", "main", "test", "replayer"]

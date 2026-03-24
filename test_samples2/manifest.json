@@ -1,0 +1,32 @@
+[
+  {
+    "sample_id": "search_web_0000",
+    "file": "search_web_0000.json",
+    "is_edge_case": false,
+    "edge_case_type": null
+  },
+  {
+    "sample_id": "search_web_0001",
+    "file": "search_web_0001.json",
+    "is_edge_case": false,
+    "edge_case_type": null
+  },
+  {
+    "sample_id": "search_web_0002",
+    "file": "search_web_0002.json",
+    "is_edge_case": true,
+    "edge_case_type": "boundary_numbers"
+  },
+  {
+    "sample_id": "search_web_0003",
+    "file": "search_web_0003.json",
+    "is_edge_case": true,
+    "edge_case_type": "boundary_numbers"
+  },
+  {
+    "sample_id": "search_web_0004",
+    "file": "search_web_0004.json",
+    "is_edge_case": true,
+    "edge_case_type": "special_chars"
+  }
+]

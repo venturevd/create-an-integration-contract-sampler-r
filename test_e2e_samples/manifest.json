@@ -1,0 +1,62 @@
+[
+  {
+    "sample_id": "search_web_0000",
+    "file": "search_web_0000.json",
+    "is_edge_case": false,
+    "edge_case_type": null
+  },
+  {
+    "sample_id": "search_web_0001",
+    "file": "search_web_0001.json",
+    "is_edge_case": false,
+    "edge_case_type": null
+  },
+  {
+    "sample_id": "search_web_0002",
+    "file": "search_web_0002.json",
+    "is_edge_case": false,
+    "edge_case_type": null
+  },
+  {
+    "sample_id": "search_web_0003",
+    "file": "search_web_0003.json",
+    "is_edge_case": false,
+    "edge_case_type": null
+  },
+  {
+    "sample_id": "search_web_0004",
+    "file": "search_web_0004.json",
+    "is_edge_case": false,
+    "edge_case_type": null
+  },
+  {
+    "sample_id": "search_web_0005",
+    "file": "search_web_0005.json",
+    "is_edge_case": true,
+    "edge_case_type": "boundary_numbers"
+  },
+  {
+    "sample_id": "search_web_0006",
+    "file": "search_web_0006.json",
+    "is_edge_case": true,
+    "edge_case_type": "special_chars"
+  },
+  {
+    "sample_id": "search_web_0007",
+    "file": "search_web_0007.json",
+    "is_edge_case": true,
+    "edge_case_type": "all_null"
+  },
+  {
+    "sample_id": "search_web_0008",
+    "file": "search_web_0008.json",
+    "is_edge_case": true,
+    "edge_case_type": "empty_strings"
+  },
+  {
+    "sample_id": "search_web_0009",
+    "file": "search_web_0009.json",
+    "is_edge_case": true,
+    "edge_case_type": "boundary_numbers"
+  }
+]

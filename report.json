@@ -1,0 +1,21 @@
+{
+  "tool_name": "unknown",
+  "samples_tested": 5,
+  "successful_count": 5,
+  "failed_count": 0,
+  "success_rate": 1.0,
+  "issues": [
+    {
+      "severity": "error",
+      "code": "SPEC_PARSE_ERROR",
+      "message": "Failed to parse spec: No module named 'agentool'",
+      "sample_id": null,
+      "field_path": null,
+      "expected": null,
+      "actual": null
+    }
+  ],
+  "generated_at": "2026-03-24T07:36:13.347170+00:00",
+  "spec_valid": false,
+  "schema_mismatches": 0
+}

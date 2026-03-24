@@ -1,0 +1,15 @@
+{
+  "tool_name": "search_web",
+  "arguments": {
+    "query": "https://example.com/path",
+    "max_results": 21,
+    "filters": {
+      "date_range": "week",
+      "language": "sample_value"
+    }
+  },
+  "sample_id": "search_web_0003",
+  "is_edge_case": false,
+  "edge_case_type": null,
+  "generated_at": "2026-03-24T07:38:07.441025+00:00"
+}

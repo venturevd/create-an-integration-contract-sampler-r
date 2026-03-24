@@ -1,0 +1,15 @@
+{
+  "tool_name": "search_web",
+  "arguments": {
+    "query": "sample_value",
+    "max_results": 15,
+    "filters": {
+      "date_range": "year",
+      "language": "2024-01-15T10:30:00Z"
+    }
+  },
+  "sample_id": "search_web_0001",
+  "is_edge_case": false,
+  "edge_case_type": null,
+  "generated_at": "2026-03-24T07:36:38.492283+00:00"
+}

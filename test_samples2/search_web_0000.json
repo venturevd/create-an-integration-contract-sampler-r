@@ -1,0 +1,16 @@
+{
+  "tool_name": "search_web",
+  "arguments": {
+    "query": "ABC123def456",
+    "max_results": 48,
+    "include_snippets": true,
+    "filters": {
+      "date_range": "day",
+      "language": "sample_value"
+    }
+  },
+  "sample_id": "search_web_0000",
+  "is_edge_case": false,
+  "edge_case_type": null,
+  "generated_at": "2026-03-24T07:36:38.492260+00:00"
+}

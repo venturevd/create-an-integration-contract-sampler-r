@@ -1,0 +1,11 @@
+{
+  "tool_name": "search_web",
+  "arguments": {
+    "query": "test@example.com",
+    "filters": {}
+  },
+  "sample_id": "search_web_0004",
+  "is_edge_case": false,
+  "edge_case_type": null,
+  "generated_at": "2026-03-24T07:38:07.441030+00:00"
+}
